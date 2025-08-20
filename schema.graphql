@@ -1,0 +1,89 @@
+type PrincipleToken_Approval {
+  id: ID!
+  owner: String!
+  spender: String!
+  value: BigInt!
+}
+
+type PrincipleToken_AuthorityUpdated {
+  id: ID!
+  authority: String!
+}
+
+type PrincipleToken_EIP712DomainChanged {
+  id: ID!
+}
+
+type PrincipleToken_FeeClaimed {
+  id: ID!
+  user: String!
+  redeemedIbts: BigInt!
+  receivedAssets: BigInt!
+}
+
+type PrincipleToken_Initialized {
+  id: ID!
+  version: BigInt!
+}
+
+type PrincipleToken_Mint {
+  id: ID!
+  from: String!
+  to: String!
+  amount: BigInt!
+}
+
+type PrincipleToken_Paused {
+  id: ID!
+  account: String!
+}
+
+type PrincipleToken_RatesStoredAtExpiry {
+  id: ID!
+  ibtRate: BigInt!
+  ptRate: BigInt!
+}
+
+type PrincipleToken_Redeem {
+  id: ID!
+  from: String!
+  to: String!
+  amount: BigInt!
+}
+
+type PrincipleToken_RewardsProxyChange {
+  id: ID!
+  oldRewardsProxy: String!
+  newRewardsProxy: String!
+}
+
+type PrincipleToken_Transfer {
+  id: ID!
+  from: String!
+  to: String!
+  value: BigInt!
+}
+
+type PrincipleToken_Unpaused {
+  id: ID!
+  account: String!
+}
+
+type PrincipleToken_YTDeployed {
+  id: ID!
+  yt: String!
+}
+
+type PrincipleToken_YieldClaimed {
+  id: ID!
+  owner: String!
+  receiver: String!
+  yieldInIBT: BigInt!
+}
+
+type PrincipleToken_YieldUpdated {
+  id: ID!
+  user: String!
+  yieldInIBT: BigInt!
+}
+
